@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Exam Buddy — your affordable examination stationery kit.">
+<title>Exam Buddy | Order</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="order">
+<header><div class="wrap"><nav>
+<a class="brand" href="index.html"><img src="exambuddy-logo.webp" alt="Exam Buddy logo"><span>Exam Buddy</span></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-label="Open navigation">☰</button>
+<div class="links" id="siteLinks">
+<a data-page="home" href="index.html">Home</a>
+<a data-page="product" href="product.html">Product</a>
+<a data-page="about" href="about.html">About Us</a>
+<a data-page="order" href="order.html">Order</a>
+<a data-page="contact" href="contact.html">Contact</a>
+</div></nav></div></header>
+<main class="page-main">
+<section class="" id="order"><div class="wrap"><div class="section-head"><span class="eyebrow">PLACE YOUR ORDER</span><h2>Get your Exam Buddy kit.</h2><p>Choose your quantity and send your order through WhatsApp.</p></div>
+<div class="order-box"><label for="customer">Your name</label><input id="customer" placeholder="Enter your name"/>
+<label for="quantity">Quantity</label><div class="qty-row"><button aria-label="Decrease quantity" class="stepper" id="minusQty" type="button">−</button><input id="quantity" min="1" type="number" value="1"/><button aria-label="Increase quantity" class="stepper" id="plusQty" type="button">+</button><span class="muted">kit(s) × RM5.00</span></div>
+<div class="total">Total: RM<span id="total">5.00</span></div>
+<div aria-live="polite" class="order-preview" id="orderPreview">Your order: 1 Exam Buddy kit · RM5.00</div>
+<label for="details">Additional note (optional)</label><textarea id="details" placeholder="Pickup or delivery details, if any" rows="3"></textarea>
+<button class="btn" id="orderButton" type="button">Order via WhatsApp</button>
+<p class="note">This button opens WhatsApp with your order details. No account or online payment is collected on this website.</p></div>
+<div class="faq feature"><h3>Quick questions</h3>
+<details><summary>What is included in one kit?</summary><p>One pen, one pencil, one ruler and one eraser in a transparent pencil case.</p></details>
+<details><summary>How much is one kit?</summary><p>One complete Exam Buddy kit costs RM5.00.</p></details>
+<details><summary>How do I place an order?</summary><p>Fill in the order details above and choose “Order via WhatsApp”. Your message will be prepared for you.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Exam Buddy · Examination Stationery Kit</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
