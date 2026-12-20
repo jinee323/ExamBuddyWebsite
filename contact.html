@@ -1,17 +1,102 @@
-<a aria-label="Exam Buddy on Instagram"
-   class="social-link"
-   href="https://www.instagram.com/exambuddykit/"
-   rel="noopener noreferrer"
-   target="_blank">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Exam Buddy for product and order enquiries.">
+    <title>Exam Buddy | Contact</title>
+    <link rel="icon" type="image/webp" href="exambuddy-logo.webp">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
 
-    <svg aria-hidden="true" viewBox="0 0 24 24">
-        <rect height="18" rx="5" width="18" x="3" y="3"></rect>
-        <circle cx="12" cy="12" r="4"></circle>
-        <circle class="ig-dot" cx="18" cy="6" r="1"></circle>
-    </svg>
+<header>
+    <div class="wrap">
+        <nav>
+            <a class="brand" href="index.html">
+                <img src="exambuddy-logo.webp" alt="Exam Buddy logo">
+                <span>Exam Buddy</span>
+            </a>
 
-    <span>
-        Instagram
-        <small>@exambuddykit</small>
-    </span>
-</a>
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-expanded="false" aria-label="Open navigation">☰</button>
+
+            <div class="links" id="siteLinks">
+                <a data-page="home" href="index.html">Home</a>
+                <a data-page="product" href="product.html">Product</a>
+                <a data-page="about" href="about.html">About Us</a>
+                <a data-page="order" href="order.html">Order</a>
+                <a data-page="contact" href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main class="page-main">
+    <section class="contact" id="contact">
+        <div class="wrap">
+            <span class="eyebrow">SAY HELLO</span>
+
+            <h2>Need more information?</h2>
+
+            <p class="muted">
+                Contact us through WhatsApp to ask about Exam Buddy or your order.
+            </p>
+
+            <a class="btn" href="order.html">Contact to order</a>
+
+            <br>
+
+            <!-- Instagram -->
+            <a aria-label="Exam Buddy on Instagram"
+               class="social-link"
+               href="https://www.instagram.com/exambuddykit?lqvp=NnRqc2t0ZTlnNnk1"
+               rel="noopener noreferrer"
+               target="_blank">
+
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <rect height="18" rx="5" width="18" x="3" y="3"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle class="ig-dot" cx="18" cy="6" r="1"></circle>
+                </svg>
+
+                <span>
+                    Instagram
+                    <small>@examreadykit</small>
+                </span>
+            </a>
+
+            <!-- TikTok -->
+            <a aria-label="Exam Buddy on TikTok"
+               class="social-link"
+               href="https://www.tiktok.com/@meowlittlefat"
+               rel="noopener noreferrer"
+               target="_blank">
+
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M19 8.5a7 7 0 0 1-4-1.3V16a5 5 0 1 1-5-5c.3 0 .7 0 1 .1v3a2 2 0 1 0 1 1.9V3h3a4.5 4.5 0 0 0 4 4.5z"></path>
+                </svg>
+
+                <span>
+                    TikTok
+                    <small>@meowlittlefat</small>
+                </span>
+            </a>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="wrap">
+        © <span id="year"></span> Exam Buddy · Examination Stationery Kit
+    </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button"
+        aria-label="Back to top">↑</button>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
